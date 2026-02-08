@@ -1,0 +1,11 @@
+prompt_id,company,prompt_type,language,agent_name,description
+tamara_bp_ar_001,tamara,broken_promise,arabic,أحمد,Tamara broken promise follow-up — Najdi Arabic senior recovery specialist
+tabby_180dpd_en_001,tabby,180dpd,english,Ahmed,Tabby 180+ DPD collection — English empathetic but persistent
+tamara_reminder_ar_001,tamara,ptp_reminder,arabic,نورا,Tamara PTP reminder — Arabic professional account specialist
+cleargrid_demo_en_001,cleargrid,demo,english,Jabi,ClearGrid demo agent — English product showcase
+stc_early_ar_001,stc_pay,early_collection,arabic,فهد,STC Pay early-stage collection — Arabic firm but fair
+noon_dispute_en_001,noon,dispute_resolution,english,Sara,Noon dispute resolution — English calm and investigative
+tabby_30dpd_ar_001,tabby,30dpd,arabic,خالد,Tabby 30 DPD first contact — Arabic friendly but focused
+tamara_legal_en_001,tamara,legal_notice,english,Omar,Tamara legal notice stage — English formal and authoritative
+stc_callback_ar_001,stc_pay,callback,arabic,منال,STC Pay callback follow-up — Arabic warm and solution-oriented
+cleargrid_survey_en_001,cleargrid,post_call_survey,english,Lina,ClearGrid post-call satisfaction survey — English friendly
